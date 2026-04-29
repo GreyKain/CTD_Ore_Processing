@@ -1,0 +1,20 @@
+{
+	"name": "CTD_Ore_Processing",
+	"title": "CyberTheDrot's ore processing mod",
+	"description": "Changing ore processing recipes. \n\nИзменение рецептов обработки руды.",
+	"author": "GreyKain",
+	"version": "2026.04.27",
+	"factorio_version": "2.0",
+	"dependencies": [
+		"base >= 2.0.76",
+		"elevated-rails",
+		"quality",
+		"space-age",
+		"angelsrefining",
+		"angelssmelting",
+		"bobplates",
+		"? alien-biomes",
+		"? rso-mod",
+		"? CTD_AB_fix"
+		]
+}
